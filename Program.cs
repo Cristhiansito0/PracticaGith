@@ -10,6 +10,7 @@ namespace E07_POO_GUAJANCRISTHIAN
     {
         static void Main(string[] args)
         {
+            Console.WriteLine( "aaaaaaaaaaaaaa");
         }
     }
 }
